@@ -48,7 +48,7 @@ create_rust() {
 name = "$name"
 version = "0.1.0"
 edition = "2021"
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 description = "$description"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/sebastienrousseau/$name"
@@ -112,7 +112,7 @@ build-backend = "hatchling.build"
 name = "$name"
 version = "0.1.0"
 description = "$description"
-authors = [{name = "Sebastien Rousseau", email = "sebastian.rousseau@gmail.com"}]
+authors = [{name = "Sebastien Rousseau", email = "sebastienrousseau@users.noreply.github.com"}]
 license = "MIT OR Apache-2.0"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -201,7 +201,7 @@ create_node() {
   "engines": {
     "node": ">=18"
   },
-  "author": "Sebastien Rousseau <sebastian.rousseau@gmail.com>",
+  "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "MIT OR Apache-2.0"
 }
 EOF
